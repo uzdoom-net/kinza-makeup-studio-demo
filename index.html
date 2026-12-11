@@ -160,6 +160,15 @@ footer .demo{margin-top:22px;font-size:.75rem;letter-spacing:.14em;text-transfor
 .wa-float:hover{background:#1eb85a}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
+
+/* photos */
+.hero{background-image:linear-gradient(180deg,rgba(253,249,243,.90),rgba(253,249,243,.80) 55%,rgba(253,249,243,.93)),url('https://images.pexels.com/photos/11439330/pexels-photo-11439330.jpeg?auto=compress&cs=tinysrgb&w=1600');background-size:cover;background-position:center 22%}
+.about-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.about-art::before{z-index:1}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile::before{z-index:1;pointer-events:none}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 52%,rgba(58,38,24,.62));z-index:1}
+.tile>div{position:relative;z-index:2}
 </style>
 </head>
 <body>
@@ -195,7 +204,7 @@ footer .demo{margin-top:22px;font-size:.75rem;letter-spacing:.14em;text-transfor
 
 <section id="about">
   <div class="wrap about-grid">
-    <div class="about-art reveal"><div class="mono"><div class="k">K</div><small>Kinza Makeup Studio</small></div></div>
+    <div class="about-art reveal"><img class="tile-img" src="https://images.pexels.com/photos/10258452/pexels-photo-10258452.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Hijabi bride in white bridal attire with tiara" loading="lazy"></div>
     <div class="about-copy reveal">
       <div class="eyebrow">About the Studio</div>
       <h2>Makeup that honours<br><em class="serif" style="color:var(--gold-d)">your</em> day, your way</h2>
@@ -238,12 +247,12 @@ footer .demo{margin-top:22px;font-size:.75rem;letter-spacing:.14em;text-transfor
       <p>From the softness of a nikah morning to full walima glam — explore the styles, then see the real work on Instagram.</p>
     </div>
     <div class="tiles">
-      <div class="tile t1 reveal"><div><small>Soft &amp; Radiant</small><span>Nikah</span></div></div>
-      <div class="tile t2 reveal"><div><small>Elegant Glam</small><span>Walima</span></div></div>
-      <div class="tile t3 reveal"><div><small>Modest &amp; Luminous</small><span>Hijabi Bride</span></div></div>
-      <div class="tile t4 reveal"><div><small>Evening Polish</small><span>Reception</span></div></div>
-      <div class="tile t5 reveal"><div><small>Timeless</small><span>Soft Glam</span></div></div>
-      <div class="tile t6 reveal"><div><small>Classic</small><span>Traditional</span></div></div>
+      <div class="tile t1 reveal"><img class="tile-img" src="https://images.pexels.com/photos/30723891/pexels-photo-30723891.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Muslim bride in white bridal attire" loading="lazy"><div><small>Soft &amp; Radiant</small><span>Nikah</span></div></div>
+      <div class="tile t2 reveal"><img class="tile-img" src="https://images.pexels.com/photos/12124462/pexels-photo-12124462.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Bride in profile beside a window in bridal attire" loading="lazy"><div><small>Elegant Glam</small><span>Walima</span></div></div>
+      <div class="tile t3 reveal"><img class="tile-img" src="https://images.pexels.com/photos/30723896/pexels-photo-30723896.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Muslim bride in white wedding attire outdoors" loading="lazy"><div><small>Modest &amp; Luminous</small><span>Hijabi Bride</span></div></div>
+      <div class="tile t4 reveal"><img class="tile-img" src="https://images.pexels.com/photos/10508476/pexels-photo-10508476.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Elegant bride holding a floral bouquet" loading="lazy"><div><small>Evening Polish</small><span>Reception</span></div></div>
+      <div class="tile t5 reveal"><img class="tile-img" src="https://images.pexels.com/photos/15530661/pexels-photo-15530661.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Makeup artist applying lipstick to a smiling bride" loading="lazy"><div><small>Timeless</small><span>Soft Glam</span></div></div>
+      <div class="tile t6 reveal"><img class="tile-img" src="https://images.pexels.com/photos/18579901/pexels-photo-18579901.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Pakistani bride in traditional bridal jewellery and attire" loading="lazy"><div><small>Classic</small><span>Traditional</span></div></div>
     </div>
     <p class="gallery-note">See real brides and recent work on Instagram — <a href="https://www.instagram.com/kinzamakeupstudio" target="_blank" rel="noopener">@kinzamakeupstudio</a></p>
   </div>
